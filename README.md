@@ -2,7 +2,7 @@
 
 Founder @ DemandMind & Product Data Scientist
 
-I build AI-driven demand forecasting and data products, focusing on turning complex data into clear, actionable decisions.
+I build AI-driven demand forecasting and decision intelligence systems, focusing on turning complex data into clear, actionable decisions.
 
 ---
 
@@ -22,7 +22,7 @@ https://www.demandmind.com
 ---
 
 ## Skills
-Python | SQL | Time Series | Machine Learning | Forecasting | Data Products
+Python | SQL | Time Series | Machine Learning | Forecasting | Predictive Analytics
 
 ---
 
